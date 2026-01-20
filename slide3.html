@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Roadmap – What Is Coming Next</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f4f4;
+  }
+
+  .slide-container {
+    width: 1280px;
+    height: 720px;
+    background-color: #ffffff;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .decorative-circle {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid #e5e7eb;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .card-shadow {
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05),
+                0 2px 4px -1px rgba(0,0,0,0.03);
+  }
+</style>
+</head>
+
+<body>
+<div class="slide-container text-slate-800">
+
+  <!-- Background -->
+  <div class="decorative-circle w-[900px] h-[900px] -left-[200px] -bottom-[300px] border-slate-100"></div>
+  <div class="decorative-circle w-[600px] h-[600px] -left-[80px] -bottom-[180px] border-slate-200 opacity-60"></div>
+
+  <!-- Header -->
+  <div class="pt-8 px-16 relative z-10 shrink-0">
+    <div class="mb-2 flex items-center gap-3">
+      <span class="h-[2px] w-8 bg-blue-800"></span>
+      <p class="text-xs font-bold tracking-widest uppercase text-blue-800">Roadmap</p>
+    </div>
+
+    <div class="flex justify-between items-end">
+      <h2 class="text-4xl font-serif text-slate-900 leading-tight font-normal"
+          style="font-family: 'Lora', serif;">
+        What Is Coming Next
+      </h2>
+      <p class="text-sm text-slate-500">Updated: Jan 2026</p>
+    </div>
+
+    <p class="text-lg text-slate-500 mt-2 font-light">
+      Key initiatives focused on proactive intelligence, lifecycle management, and continuous optimization.
+    </p>
+  </div>
+
+  <!-- Main Content (VERTICAL STACK) -->
+  <div class="flex-1 px-16 mt-6 mb-6 relative z-10">
+    <div class="flex flex-col gap-6 h-full">
+
+      <!-- Card 1 -->
+      <div class="bg-slate-50 border-l-4 border-blue-600 p-6 card-shadow flex items-start gap-6">
+        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-700 shrink-0">
+          <i class="fa-solid fa-robot text-lg"></i>
+        </div>
+        <div class="flex-1">
+          <div class="flex justify-between items-start mb-1">
+            <h3 class="text-lg font-bold text-slate-800">AI Recommendation Agent</h3>
+            <span class="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded">
+              High Impact
+            </span>
+          </div>
+          <p class="text-slate-600 text-sm leading-snug">
+            Generates best-fit product bundles by analyzing historical install base data
+            and active opportunity context, enabling informed seller conversations.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-slate-50 border-l-4 border-orange-500 p-6 card-shadow flex items-start gap-6">
+        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center text-orange-600 shrink-0">
+          <i class="fa-solid fa-triangle-exclamation text-lg"></i>
+        </div>
+        <div class="flex-1">
+          <div class="flex justify-between items-start mb-1">
+            <h3 class="text-lg font-bold text-slate-800">EOSL & Expiry Alerts</h3>
+            <span class="bg-slate-100 text-slate-600 text-xs font-bold px-3 py-1 rounded">
+              Retention
+            </span>
+          </div>
+          <p class="text-slate-600 text-sm leading-snug">
+            Proactively identifies products nearing End of Service Life or contract expiry,
+            triggering timely upgrade and renewal actions.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-slate-50 border-l-4 border-indigo-600 p-6 card-shadow flex items-start gap-6">
+        <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center text-indigo-700 shrink-0">
+          <i class="fa-solid fa-arrows-rotate text-lg"></i>
+        </div>
+        <div class="flex-1">
+          <div class="flex justify-between items-start mb-1">
+            <h3 class="text-lg font-bold text-slate-800">Continuous AI Improvement</h3>
+            <span class="bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded">
+              Optimization
+            </span>
+          </div>
+          <p class="text-slate-600 text-sm leading-snug">
+            Self-optimizing models learn from seller interactions and deal outcomes,
+            continuously refining accuracy, relevance, and win rates.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="w-full px-16 py-4 bg-white/90 backdrop-blur-sm shadow-inner relative z-10">
+    <div class="flex justify-between items-center max-w-6xl mx-auto">
+
+      <div class="flex items-center gap-3">
+        <div class="bg-blue-600/20 p-2 rounded text-blue-300">
+          <i class="fa-solid fa-users-cog"></i>
+        </div>
+        <span class="text-sm font-medium">Owners: Product & Engineering Teams</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="bg-indigo-600/20 p-2 rounded text-indigo-300">
+          <i class="fa-solid fa-link"></i>
+        </div>
+        <span class="text-sm font-medium">Dependencies: TDNA API, Stakeholder Sign-off</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
